@@ -190,6 +190,17 @@
       "category_abbr": "C"
     },
     {
+      "id": "15688",
+      "title": "Fever Pitch极度狂热 (Cha Cha) (DJ BIGNING Remix)",
+      "filename": "Fever Pitch极度狂热 (Cha Cha) (DJ BIGNING Remix)_15688.mp3",
+      "size": 2664895,
+      "bpm": null,
+      "section": 4,
+      "intro_beats": 0,
+      "category": "恰恰",
+      "category_abbr": "C"
+    },
+    {
       "id": "4862",
       "title": "Happy Birthday To You (Cha Cha 31)",
       "filename": "Happy Birthday To You (Cha Cha 31)_4862.mp3",
@@ -564,22 +575,22 @@
       "category_abbr": "C"
     },
     {
-      "id": "5156",
-      "title": "The Green Leaves Of Summer(方瑞remix)",
-      "filename": "The Green Leaves Of Summer(方瑞remix)_5156.mp3",
-      "size": 2396390,
-      "bpm": 122,
+      "id": "5155",
+      "title": "The boy(方瑞remix)",
+      "filename": "The boy(方瑞remix)_5155.mp3",
+      "size": 3101696,
+      "bpm": 124,
       "section": 4,
       "intro_beats": 0,
       "category": "恰恰",
       "category_abbr": "C"
     },
     {
-      "id": "5155",
-      "title": "The boy(方瑞remix)",
-      "filename": "The boy(方瑞remix)_5155.mp3",
-      "size": 3101696,
-      "bpm": 124,
+      "id": "5156",
+      "title": "The Green Leaves Of Summer(方瑞remix)",
+      "filename": "The Green Leaves Of Summer(方瑞remix)_5156.mp3",
+      "size": 2396390,
+      "bpm": 122,
       "section": 4,
       "intro_beats": 0,
       "category": "恰恰",
